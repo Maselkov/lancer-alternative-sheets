@@ -5,7 +5,7 @@
   "version": "0.0.0",
   "compatibility": {
     "minimum": "13",
-    "verified": "13"
+    "verified": "14"
   },
   "relationships": {
     "systems": [
@@ -56,10 +56,10 @@
     }
   },
   "socket": true,
-  "url": "https://github.com/annoyedb/lancer-alternative-sheets",
-  "manifest": "https://github.com/annoyedb/lancer-alternative-sheets/releases/latest/download/module.json",
-  "download": "https://github.com/annoyedb/lancer-alternative-sheets/releases/latest/download/module.zip",
+  "url": "https://github.com/Maselkov/lancer-alternative-sheets",
+  "manifest": "https://github.com/Maselkov/lancer-alternative-sheets/releases/latest/download/module.json",
+  "download": "https://github.com/Maselkov/lancer-alternative-sheets/releases/latest/download/module.zip",
   "readme": "https://github.com/annoyedb/lancer-alternative-sheets/blob/master/README.md",
   "changelog": "https://github.com/annoyedb/lancer-alternative-sheets/blob/master/CHANGELOG.md",
-  "bugs": "https://github.com/annoyedb/lancer-alternative-sheets/issues"
+  "bugs": "https://github.com/Maselkov/lancer-alternative-sheets/issues"
 }

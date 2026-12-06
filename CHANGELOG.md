@@ -1,3 +1,8 @@
+# 1.5.7-v14.1 Foundry v14 compatibility
+
+- Marked as verified for FoundryVTT 14, so Foundry no longer flags it as incompatible. No code changes from upstream 1.5.7.
+- Install and update links point at this fork (Maselkov/lancer-alternative-sheets).
+
 # 1.5.7
 ## Changes
 * Removed glow on editing bond buttons because I find it hard to look at and changed the edit bond icon to something more visually intuitive
